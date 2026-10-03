@@ -1,12 +1,17 @@
 # Open Guide Translations
 
-Translations of a short open-source guide into Spanish and French, reviewed paragraph by paragraph. The source text is MIT licensed, and every translation keeps the meaning, tone, and formatting of the original.
+The goal: Spanish and French translations of a short open-source guide, reviewed paragraph by paragraph. The source text is MIT licensed, and every translation should keep the meaning, tone, and formatting of the original. The project has just started, so no translations exist yet.
 
-## What is here
+## What is here now
 
 - `source/en/guide.md`: the original guide in English (MIT licensed, written for this project).
-- `translations/es/` and `translations/fr/`: translations, one file per source file.
-- `glossary.md`: agreed translations for recurring terms.
+- `glossary.md`: agreed translations for recurring terms, started with one entry.
+- `translations/es/` and `translations/fr/`: empty folders for now.
+
+## Planned, as open tasks
+
+- A Spanish and a French translation of `source/en/guide.md`, one file per source file.
+- More glossary entries as translators agree on terms.
 
 ## How translations are reviewed
 
